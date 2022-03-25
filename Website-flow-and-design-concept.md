@@ -1,4 +1,4 @@
-# Website flow and design concept
+# Website Flow and Design Concept
 **General Idea:** A continuous scrolling website featuring artifacts from latest to oldest.
 
 ## Structure
