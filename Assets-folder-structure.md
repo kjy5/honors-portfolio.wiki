@@ -16,3 +16,6 @@
 | `{Artifact Title}` | Some string                       | Title defined in `content.tsv`                                     |
 | `{file}`           | Some positive integer or "`meta`" | Zero-indexed number for image, or the metadata file for them       |
 | `{ext}`            | `webp`, `pdf`, `tsv`              | `webp` for images, `pdf` for documents, and `tsv` for `meta` files |
+
+## `meta.tsv` files
+Holds image dimensions, name, and description. PhotoSwipe (image gallery extension used) requires image dimensions. The file and web optimized images are generated using a macOS Shortcut. 
