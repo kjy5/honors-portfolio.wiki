@@ -3,6 +3,6 @@
 This is where I will be documenting how the code works for my own future reference.
 
 ## Table of Contents
-* [[Assets folder structure]]
-* [[Website flow and design concept]]
-* [[Code structure]]
+* [[Assets Folder Structure]]
+* [[Website Flow and Design Concept]]
+* [[Code Structure]]
