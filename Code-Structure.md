@@ -4,10 +4,10 @@
 | File/Directory   | Purpose                                                                             |
 | ---------------- | ----------------------------------------------------------------------------------- |
 | `index.html`     | Root HTML file with basic structure and Javascript file linking                     |
-| `src/assets`     | Assets directory. See [Assets Folder Structure]                                     |
-| `src/components` | React components (JavaScript files that will create HTML elements)                  |
-| `src/scripts`    | JavaScript files that run the 3D graphics or help with data going to the components |
-| `src/styles`     | CSS files that help with the layout and styling of the website                      |
+| `src/content`     | Text assets directory. See [[Assets Handling]]                                     |
+| `src/components` | React components (`tsx` files that will create HTML elements)                  |
+| `src/scripts`    | TypeScript files that run the 3D graphics or help with data going to the components |
+| `src/styles`     | SCSS files that help with the layout and styling of the website                      |
 
 ## Frameworks and technologies
 * NPM is used for package management
@@ -18,13 +18,13 @@
 ## Artifacts
 **In General:** holds the headings and content of artifacts and year/quarter separators
 
-* `Artifacts.jsx`: Parent component which holds the headings, cards, and commponents
-* `ArtifactCard.jsx`: Heading, subtitle, and 3D graphic
-* `ArtifactContents.jsx`: Artifact text, images, and embedded content
+* `Artifacts.tsx`: Parent component which holds the headings, cards, and commponents
+* `ArtifactCard.tsx`: Heading, subtitle, and 3D graphic
+* `ArtifactContents.tsx`: Artifact text, images, and embedded content
 
-## Asset imports (`src/scripts/asset-imports.js`)
+## Asset imports (`src/scripts/asset-imports.ts`)
 **In General:** Import local assets into code to get Vite to bundle them
 Also...
 * Hold URLs for external embedded assets
-* Import `meta.tsv` files as urls
+* Import `metas/{name}.tsv` files as urls
 * `export` the assets as objects to access them with the artifact titles in code (object names: `imageAssets`, `imageAssetMetas`, `embedAssets`)
