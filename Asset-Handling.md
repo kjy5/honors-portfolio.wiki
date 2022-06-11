@@ -1,7 +1,7 @@
-- Text content are stored in the `src/content` folder
-- Binary content are stored in my Google Drive
-  - Google Drive can create public URLs for files, acting like a CDN
-# What it goes where?
+- Text content is stored in the `src/content` folder
+- Binary content is stored in my Google Drive
+  - Google Drive can create public URLs for files, acting as a CDN
+# What goes where?
 ## `src/content`
 - Artifact text and info (`content.tsv`)
 - Artifact metadata (`metas/{name}.tsv`)
@@ -20,4 +20,4 @@
 # `metas/{name}.tsv` files
 - Holds image dimensions, name, and description
 - PhotoSwipe (image gallery extension used) requires image dimensions
-- The file and web optimized images are generated using a macOS Shortcut
+- The file and web-optimized images are generated using a macOS Shortcut
