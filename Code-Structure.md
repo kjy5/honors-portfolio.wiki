@@ -1,7 +1,7 @@
 | File/Directory   | Purpose                                                                             |
 | ---------------- | ----------------------------------------------------------------------------------- |
 | `index.html`     | Root HTML file with basic structure and Javascript file linking                     |
-| `src/content`     | Text assets directory. See [[Assets Handling]]                                     |
+| `src/content`     | Text assets directory. See [[Asset Handling]]                                     |
 | `src/components` | React components (`tsx` files that will create HTML elements)                  |
 | `src/scripts`    | TypeScript files that run the 3D graphics or help with data going to the components |
 | `src/styles`     | SCSS files that help with the layout and styling of the website                      |
@@ -15,7 +15,7 @@
 # Artifacts
 **In General:** holds the headings and content of artifacts and year/quarter separators
 
-- `Artifacts.tsx`: Parent component which holds the headings, cards, and commponents
+- `Artifacts.tsx`: Parent component which holds the headings, cards, and components
 - `ArtifactCard.tsx`: Heading, subtitle, and 3D graphic
 - `ArtifactContents.tsx`: Artifact text, images, and embedded content
 
