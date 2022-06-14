@@ -1,7 +1,7 @@
 - Text content and metas are stored in the `src/assets` folder
   - Fonts are also stored here for faster loading
   - Favicon (as SVG) is also stored here for faster loading
-- Binary content is served via Cloudinary
+- Binary content is served via [Cloudinary](https://cloudinary.com)
 
 # What goes where?
 ## `src/assets/`
