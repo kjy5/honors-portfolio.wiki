@@ -1,8 +1,8 @@
 - Text content and metas are stored in the `src/assets` folder
   - Fonts are also stored here for faster loading
   - Favicon (as SVG) is also stored here for faster loading
-- Binary content is stored in my Google Drive
-  - Google Drive can create public URLs for files, acting as a CDN
+- Binary content is served via Cloudinary
+
 # What goes where?
 ## `src/assets/`
 - Artifact text and info (`content.tsv`)
@@ -11,14 +11,14 @@
 - Fonts (both font file and JSON conversions)
 - Website Favicon (`favicon.svg`)
 
-## Google Drive
+## Cloudinary
 - 3D models as GLB files
 - Artifact images
 - Artifact thumbnails
 - Artifact PDFs
 
-# Google Drive organization (does not affect code)
-- Folders called `{name}` hold any assets, arbitrarily organized
+# Cloudinary organization (does not affect code)
+- Folders called `Honors Portfolio/{name}` hold any assets, arbitrarily organized
 - All files are then given a publicly accessible shared link
 
 # Meta files
