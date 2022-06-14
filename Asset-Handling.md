@@ -28,5 +28,5 @@
 - The file and web-optimized images are generated using a macOS Shortcut
 
 ## `link_metas/{name}.tsv` files
-- Holds link title, description, url, and image url
+- Holds link title, description, URL, and image URL
 - Data is created with the help of an iframely API call: `http://iframely.server.crestify.com/iframely?url=`
