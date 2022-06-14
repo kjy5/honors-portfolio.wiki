@@ -23,7 +23,7 @@
 
 # Meta files
 ## `image_metas/{name}.tsv` files
-- Holds image dimensions, name, and description
+- Holds image dimensions, name, and description, thumbnail URL, and image URL
 - PhotoSwipe (image gallery extension used) requires image dimensions
 - The file and web-optimized images are generated using a macOS Shortcut
 
