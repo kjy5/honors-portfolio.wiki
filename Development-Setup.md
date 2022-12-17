@@ -1,0 +1,2 @@
+These are the tools I used and the steps I took to create a working environment to build and develop this website. This
+includes what packages I installed and any special notes for importing and/or setup.
