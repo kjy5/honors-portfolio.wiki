@@ -32,6 +32,5 @@ includes what packages I installed and any special notes for importing and/or se
 
 - Sass: `npm i -D sass`
 - Three.js: `npm i three`
-  - `npm i -D @types/three` (for TypeScript)
-  - `import * as THREE from 'three';`
-  - 
+    - `npm i -D @types/three` (for TypeScript)
+    - `import * as THREE from 'three';`
