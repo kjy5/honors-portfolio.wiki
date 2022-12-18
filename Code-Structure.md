@@ -24,6 +24,7 @@
 # Asset imports (`src/scripts/asset-imports.ts`)
 
 **In General:** Import local assets into code to get Vite to bundle them
+
 Also...
 
 - Hold URLs for external embedded assets

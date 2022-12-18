@@ -1,7 +1,7 @@
 - Text content and metas are stored in the `src/assets` folder
     - Fonts are also stored here for faster loading
     - Favicon (as SVG) is also stored here for faster loading
-- Binary content is served via [Cloudinary](https://cloudinary.com)
+- Graphical content is served via [Cloudinary](https://cloudinary.com)
 
 # What goes where?
 
@@ -15,7 +15,7 @@
 
 ## Cloudinary
 
-- 3D models as GLB files
+- 3D models as ThreeJS JSON scene files
 - Artifact images
 - Artifact thumbnails
 - Artifact PDFs
@@ -30,7 +30,7 @@
 ## `image_metas/{name}.tsv` files
 
 - Holds image dimensions, name, and description, thumbnail URL, and image URL
-- PhotoSwipe (image gallery extension used) requires image dimensions
+  - PhotoSwipe (image gallery extension used) requires image dimensions
 - The file and web-optimized images are generated using a macOS Shortcut
 
 ## `link_metas/{name}.tsv` files
