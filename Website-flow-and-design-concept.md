@@ -10,7 +10,8 @@ A continuous scrolling website featuring artifacts from latest to oldest.
 
 - Is a visual timeline of the artifacts
 - Gives viewers a sense of where they are on the website
-- Starts horizontal at the top and transitions to vertical and stays with the viewer
+- Starts horizontal at the top and transitions to vertical and stays with the
+  viewer
 
 ## Year / Quarter Headers
 
